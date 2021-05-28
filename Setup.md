@@ -1,4 +1,4 @@
-## Setting up AudioLink in worlds
+## Adding AudioLink to a world
 
 #### Requirements
 - [Unity 2018.4.20f1](https://unity3d.com/get-unity/download/archive)
